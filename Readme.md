@@ -5,11 +5,12 @@
 * We recommend to turn ON the Fall Detection switch only when you are out of your home for battery optimization.
 * For dual sim phones, please make sure to insert your messaging SIM in slot 1.
 * Turn off battery optimization to allow smooth running of Raksha app in the background. Follow below steps to disable battery optimization.
-> 
-    1. Open your phone's Settings app.
-    2. Tap Apps & notifications and then Advanced and then Special app access and then Battery optimization. OR Tap Battery and then Battery optimization.
-    3. Find Raksha app in the list and change Battery optimization to Don't optimise.
-
+```
+1. Open your phone's Settings app.
+2. Tap Apps & notifications and then Advanced and then Special app access and then Battery optimization. 
+OR Tap Battery and then Battery optimization.
+3. Find Raksha app in the list and change Battery optimization to Don't optimise.
+```
 
 
 
